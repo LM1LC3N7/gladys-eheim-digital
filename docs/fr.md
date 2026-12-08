@@ -104,3 +104,5 @@ Les journaux ne contiennent jamais les adresses MAC.
 
 Protocole porté depuis [eheimdigital](https://codeberg.org/autinerd/eheimdigital)
 (autinerd, MIT). Source : <https://github.com/LM1LC3N7/gladys-eheim-digital>.
+
+EHEIM et son logo sont des marques d'EHEIM GmbH & Co. KG. Cette intégration est non officielle, sans lien avec EHEIM GmbH & Co. KG ni approuvée par EHEIM GmbH & Co. KG.

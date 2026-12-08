@@ -97,3 +97,5 @@ name stored in the hub. Logs never contain the MAC addresses.
 
 Protocol ported from [eheimdigital](https://codeberg.org/autinerd/eheimdigital)
 (autinerd, MIT). Source: <https://github.com/LM1LC3N7/gladys-eheim-digital>.
+
+EHEIM and its logo are trademarks of EHEIM GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by EHEIM GmbH & Co. KG.

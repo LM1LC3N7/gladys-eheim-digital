@@ -171,3 +171,4 @@ github:GladysAssistant/integration-store .`) cannot be run by the
 ## Next patch
 
 - Migration review minors: see `_lots/migration-reviews/w13-gladys-eheim-digital-r1.md`.
+- 2026-12-08 — Logo: permitted; https://eheim.com/en_GB/legal-information/imprint/ only a general copyright clause (content and pictorial material), no clause on logos or marks; logo = https://eheim.com/media/be/75/40/1706017978/eheim_logo.png (site header logo); holder EHEIM GmbH & Co. KG read in the imprint.

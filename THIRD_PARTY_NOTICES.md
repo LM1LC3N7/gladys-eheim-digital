@@ -58,3 +58,5 @@ SOFTWARE.
 not copied), MIT License, by Einar Otto Stangvik, Arnout Kazemier, Luigi
 Pinca and contributors. Its license is in `node_modules/ws/LICENSE` of the
 image.
+
+EHEIM and its logo are trademarks of EHEIM GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by EHEIM GmbH & Co. KG.
